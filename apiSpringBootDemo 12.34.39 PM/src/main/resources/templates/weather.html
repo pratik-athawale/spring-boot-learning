@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Weather Information</title>
+    <style>
+        table,td {
+            border: 1px solid red;
+            border-collapse: collapse;
+            margin: auto;
+            padding: 10px;
+        }
+        h1 {text-align: center;}
+    </style>
+</head>
+<body>
+<h1>Current Weather Information</h1>
+<!--<h2 th:utext="${wObj}" ></h2>-->
+
+<table>
+
+    <tr>
+        <td>elevation</td>
+        <td th:utext="${wObj.elevation}"></td>
+    </tr>
+
+    <tr>
+        <td>generationtime_ms</td>
+        <td th:utext="${wObj.generationtime_ms}"></td>
+    </tr>
+
+    <tr>
+        <td>latitude</td>
+        <td th:utext="${wObj.latitude}"></td>
+    </tr>
+
+    <tr>
+        <td>longitude</td>
+        <td th:utext="${wObj.longitude}"></td>
+    </tr>
+
+    <tr>
+        <td>timezone</td>
+        <td th:utext="${wObj.timezone}"></td>
+    </tr>
+
+
+    <tr>
+        <td>timezone_abbreviation</td>
+        <td th:utext="${wObj.timezone_abbreviation}"></td>
+    </tr>
+
+    <tr>
+        <td>utc_offset_seconds</td>
+        <td th:utext="${wObj.utc_offset_seconds}"></td>
+    </tr>
+
+    <br>
+
+
+    <tr>
+        <td><h5>Current Weather:</h5></td>
+    </tr>
+
+    <tr>
+        <td>Current Temperature</td>
+        <td th:utext="${wObj.current_weather.temperature}"></td>
+    </tr>
+
+    <tr>
+        <td>windspeed</td>
+        <td th:utext="${wObj.current_weather.windspeed}"></td>
+    </tr>
+
+    <tr>
+        <td>winddirection</td>
+        <td th:utext="${wObj.current_weather.winddirection}"></td>
+    </tr>
+
+
+    <tr>
+        <td>weathercode</td>
+        <td th:utext="${wObj.current_weather.weathercode}"></td>
+    </tr>
+
+
+    <tr>
+        <td>is_day</td>
+        <td th:utext="${wObj.current_weather.is_day}"></td>
+    </tr>
+
+    <tr>
+        <td>time</td>
+        <td th:utext="${wObj.current_weather.time}"></td>
+    </tr>
+
+
+</table>
+</body>
+</html>
